@@ -1,0 +1,22 @@
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.deps.json
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.pdb
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.AssemblyInfoInputs.cache
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.AssemblyInfo.cs
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.csproj.CoreCompileInputs.cache
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\refint\Prova2Bim.Dominio.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.pdb
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\ref\Prova2Bim.Dominio.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.deps.json
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\bin\Debug\net8.0\Prova2Bim.Dominio.pdb
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.AssemblyInfoInputs.cache
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.AssemblyInfo.cs
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\refint\Prova2Bim.Dominio.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\Prova2Bim.Dominio.pdb
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Dominio\obj\Debug\net8.0\ref\Prova2Bim.Dominio.dll

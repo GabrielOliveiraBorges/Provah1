@@ -1,0 +1,22 @@
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.deps.json
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.pdb
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.AssemblyInfoInputs.cache
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.AssemblyInfo.cs
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.csproj.CoreCompileInputs.cache
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\refint\Prova2Bim.Application.dll
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.pdb
+D:\faculdade\2025_2\web\projeto\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\ref\Prova2Bim.Application.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.deps.json
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\bin\Debug\net8.0\Prova2Bim.Application.pdb
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.AssemblyInfoInputs.cache
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.AssemblyInfo.cs
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.csproj.CoreCompileInputs.cache
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\refint\Prova2Bim.Application.dll
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\Prova2Bim.Application.pdb
+C:\Users\joaov\OneDrive\Área de Trabalho\Prova2Bim_136-639003790092393081\Prova2Bim\Prova2Bim.Application\obj\Debug\net8.0\ref\Prova2Bim.Application.dll

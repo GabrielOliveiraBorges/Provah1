@@ -1,0 +1,154 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E42F6CA1-9E5E-43BF-8BE7-E197F449ADE0}|Prova.Data\\Prova2Bim.Data.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova.data\\repositorio\\criancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42F6CA1-9E5E-43BF-8BE7-E197F449ADE0}|Prova.Data\\Prova2Bim.Data.csproj|solutionrelative:prova.data\\repositorio\\criancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C87006-B5F3-4A44-88F8-5F504439CA95}|Prova2Bim.Application\\Prova2Bim.Application.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.application\\services\\criancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C87006-B5F3-4A44-88F8-5F504439CA95}|Prova2Bim.Application\\Prova2Bim.Application.csproj|solutionrelative:prova2bim.application\\services\\criancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.api\\controllers\\criancacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|solutionrelative:prova2bim.api\\controllers\\criancacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\interfaces\\icriancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\interfaces\\icriancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\interfaces\\icriancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\interfaces\\icriancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\lenovo\\downloads\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\entidades\\crianca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\entidades\\crianca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CriancaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "RelativeDocumentMoniker": "Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "RelativeToolTip": "Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAQwFsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:58:28.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CriancaService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Application\\Services\\CriancaService.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Application\\Services\\CriancaService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Application\\Services\\CriancaService.cs",
+              "RelativeToolTip": "Prova2Bim.Application\\Services\\CriancaService.cs",
+              "ViewState": "AgIAACcAAAAAAAAAAADwv0kAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:58:19.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CriancaController.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "RelativeToolTip": "Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:54:03.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICriancaService.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAowAoAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:51:55.453Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICriancaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:50:06.836Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Crianca.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Downloads\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:50:44.543Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

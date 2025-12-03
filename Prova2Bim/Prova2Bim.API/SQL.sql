@@ -1,0 +1,10 @@
+CREATE TABLE Criancas (
+    Id INT IDENTITY PRIMARY KEY,
+    Nome VARCHAR(120) NOT NULL,
+    Idade INT NOT NULL,
+    CPF VARCHAR(20) NOT NULL UNIQUE,
+    TemAlergia BIT NOT NULL,
+    DescricaoAlergia VARCHAR(255),
+    NomeMae VARCHAR(120) NOT NULL,
+    TelefonePais VARCHAR(50) NOT NULL
+);

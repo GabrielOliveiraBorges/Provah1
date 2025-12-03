@@ -1,0 +1,152 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.api\\script_sql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}",
+      "RelativeMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|solutionrelative:prova2bim.api\\script_sql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\prova2bim.dominio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\prova2bim.dominio.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\entidades\\crianca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\entidades\\crianca.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\interfaces\\icriancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\interfaces\\icriancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.dominio\\interfaces\\icriancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D4E5DF6B-697B-4563-A472-CE98A62A3133}|Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj|solutionrelative:prova2bim.dominio\\interfaces\\icriancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E42F6CA1-9E5E-43BF-8BE7-E197F449ADE0}|Prova.Data\\Prova2Bim.Data.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova.data\\repositorio\\criancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E42F6CA1-9E5E-43BF-8BE7-E197F449ADE0}|Prova.Data\\Prova2Bim.Data.csproj|solutionrelative:prova.data\\repositorio\\criancarepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{21C87006-B5F3-4A44-88F8-5F504439CA95}|Prova2Bim.Application\\Prova2Bim.Application.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.application\\services\\criancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{21C87006-B5F3-4A44-88F8-5F504439CA95}|Prova2Bim.Application\\Prova2Bim.Application.csproj|solutionrelative:prova2bim.application\\services\\criancaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.api\\controllers\\criancacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|solutionrelative:prova2bim.api\\controllers\\criancacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|c:\\users\\joaov\\onedrive\\\u00E1rea de trabalho\\prova2bim_136-639003790092393081\\prova2bim\\prova2bim.api\\script_sql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame",
+      "RelativeMoniker": "D:0:0:{FFBC16AF-0DA5-40B8-9A70-5DC3B13D0D88}|Prova2Bim.API\\Prova2Bim.API.csproj|solutionrelative:prova2bim.api\\script_sql.sql||{CC5D8DF0-88F4-4BB2-9DBB-B48CEE65C30A}|CodeFrame"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Script_SQL.sql ",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Script_SQL.sql",
+              "RelativeDocumentMoniker": "Prova2Bim.API\\Script_SQL.sql",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Script_SQL.sql",
+              "RelativeToolTip": "Prova2Bim.API\\Script_SQL.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-12-03T22:36:35.9Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CriancaController.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "RelativeToolTip": "Prova2Bim.API\\Controllers\\CriancaController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:29:42.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CriancaService.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Application\\Services\\CriancaService.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Application\\Services\\CriancaService.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Application\\Services\\CriancaService.cs",
+              "RelativeToolTip": "Prova2Bim.Application\\Services\\CriancaService.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:27:38.927Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CriancaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "RelativeDocumentMoniker": "Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "RelativeToolTip": "Prova.Data\\Repositorio\\CriancaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFoAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:23:17.533Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ICriancaRepository.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Interfaces\\ICriancaRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:22:16.415Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ICriancaService.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Interfaces\\ICriancaService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:22:07.163Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Crianca.cs",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Entidades\\Crianca.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T22:19:24.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Prova2Bim.Dominio.csproj",
+              "DocumentMoniker": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj",
+              "RelativeDocumentMoniker": "Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj",
+              "ToolTip": "C:\\Users\\joaov\\OneDrive\\\u00C1rea de Trabalho\\Prova2Bim_136-639003790092393081\\Prova2Bim\\Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj",
+              "RelativeToolTip": "Prova2Bim.Dominio\\Prova2Bim.Dominio.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-12-03T22:18:43.922Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
